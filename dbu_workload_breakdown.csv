@@ -1,0 +1,5 @@
+date,workspace,workload_type,total_dbus,percentage_of_total
+2026-01-05,prod_ws,BI_QUERIES,420,31
+2026-01-05,prod_ws,ETL_PIPELINES,610,45
+2026-01-05,prod_ws,ML_WORKLOADS,280,21
+2026-01-05,prod_ws,ADHOC,44,3

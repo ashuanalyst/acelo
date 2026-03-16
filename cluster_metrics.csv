@@ -1,0 +1,4 @@
+cluster_id,cluster_name,node_type,workers,auto_scale_enabled,avg_cpu_percent,avg_memory_percent,peak_cpu_percent,peak_memory_percent,uptime_hours,total_dbus
+CL-201,retail-bi-cluster,i3.xlarge,8,True,62,71,89,93,14.2,312
+CL-305,etl-heavy-cluster,r5.4xlarge,12,True,78,84,96,95,18.5,610
+CL-410,ml-training-cluster,m5.8xlarge,16,False,69,88,91,97,11.3,432

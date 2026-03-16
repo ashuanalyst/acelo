@@ -1,0 +1,6 @@
+event_time,user_name,action,object_type,object_name,ip_address,access_result
+05-01-2026 09:01,retail_bi_user,LOGIN,WORKSPACE,prod_ws,10.24.18.12,SUCCESS
+05-01-2026 09:15,data_eng_team,QUERY_EXECUTE,TABLE,sales_delta,10.24.18.20,SUCCESS
+05-01-2026 10:40,finance_user,READ,TABLE,revenue_gold,10.24.18.45,SUCCESS
+05-01-2026 11:20,ml_pipeline,WRITE,TABLE,demand_forecast,10.24.19.10,SUCCESS
+05-01-2026 11:45,unknown_user,READ,TABLE,payroll_sensitive,10.24.21.88,DENIED

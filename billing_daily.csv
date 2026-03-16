@@ -1,0 +1,4 @@
+date,workspace,total_dbus,databricks_cost_usd,cloud_compute_cost_usd,total_cost_usd,peak_dbu_hour,avg_dbu_per_hour
+2026-01-03,prod_ws,1120,7840,5460,13300,152,46.6
+2026-01-04,prod_ws,1245,8715,6020,14735,160,51.8
+2026-01-05,prod_ws,1354,9478,6410,15888,168,56.4
